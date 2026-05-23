@@ -1,0 +1,10 @@
+web-spider-recon/
+│
+├── recon.py             # Main entry point (CLI handler)
+├── core/
+│   ├── __init__.py
+│   ├── parser.py        # Web scraping aur link extraction logic
+│   └── network.py       # DNS aur IP resolution logic
+│
+├── requirements.txt     # Dependencies list
+└── README.md            # Project guide
